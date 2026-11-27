@@ -1,0 +1,96 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .song{
+            height: 400px;
+            width: 300px;
+            background-color: red;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+
+    <script>
+    //function greet(name, age = 22) {
+    //    console.log("Hello, " + name + "! You are " + age + " years old.");
+    //}
+    //greet("Alice", 25);
+    //greet("Bob", 30);
+    //greet("Charlie");
+
+   // let myfunction = function() {
+      //  console.log("This is a function expression.");
+    //};
+
+//     let fun = function() {
+//         console.log("i am a function");
+//     };
+//     fun();
+
+//     //myfunction();
+
+//     let arr = [11, 22, 33, 44, 55];
+//     let arrowFunction = () => {
+//         console.log(arr);
+//     };
+//     arrowFunction();
+
+//     for (let i = 0; i < arr.length; i++) {
+//         console.log(arr[i]);
+//     }
+
+//     let arr2 = [33, 44, 55, 66, 77, 88];
+//     for (let i = 0; i < arr2.length; i++) {
+//         console.log(arr2[i]);
+//     }
+// // object : is the collection of key value pairs, refering to the single entity
+//     let car={
+//         name: "BMW",
+//         model: "X5",
+//         year: 2022,
+//         price: 50000
+//     }
+//     console.log(car.name);
+//     let p = "price";
+//     console.log(car[p]);q
+
+    let chottabheem = [
+        {name: "Bheem", age: 25,power: "Super Strength"},
+        {name: "Chutki", age: 23,power: "Intelligence"},
+        {name: "Raju", age: 20,power: "Bravery"}
+    ];
+    // console.log(chottabheem);
+    // console.log(chottabheem[0].name);
+    // console.log(chottabheem[1].name);
+    // console.log(chottabheem[2].name);
+    for(let i=0; i<chottabheem.length; i++){
+        console.log(chottabheem[i].name);
+    }
+    chottabheem.forEach((element, index, array) => {
+        console.log(element.name);
+    });
+    chottabheem.forEach((element,index,array) => {
+         console.log(element["power"]);
+    });
+    chottabheem.forEach((element, index, array) => {
+        console.log(index);
+     });
+    chottabheem.forEach((element, index, array) => {
+        console.log(array);
+     });
+    chottabheem.map((element, index, array) => {
+        console.log(element.name);
+    });
+    let maps = chottabheem.map((element,index,array) =>{
+        console.log(index);
+        return element.age * 2;
+    });
+
+    </script>
+</body>
+</html> -->
